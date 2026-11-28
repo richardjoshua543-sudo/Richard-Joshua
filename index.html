@@ -1,0 +1,1005 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richard Joshua Ojone | Mechatronics Engineer</title>
+  <meta name="description" content="Portfolio of Richard Joshua Ojone — Mechatronics Engineering Graduate (B.Eng.) & Robotics Engineer specializing in Autonomous Systems, 3D CAD Design (SolidWorks, CATIA, AutoCAD), Sensor Fusion, and Embedded C." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Blueprint Background Grid & Ambient Glows -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="ambient-glow glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow glow-2" aria-hidden="true"></div>
+
+  <!-- Floating Rounded Pill Header (Matching Reference Screenshot) -->
+  <header class="site-header" id="top">
+    <div class="container pill-header-wrap">
+      <div class="pill-navbar">
+        <!-- Left: Green Status Dot + Full Name -->
+        <a href="#top" class="pill-brand">
+          <span class="status-dot pulse"></span>
+          <span class="pill-brand-name">Richard Joshua</span>
+        </a>
+
+        <!-- Center: Inner Pill Nav (Home | Projects | CAD Portfolio | Resume) -->
+        <nav class="pill-center-nav" aria-label="Primary Navigation">
+          <a href="#top" class="pill-nav-link active">Home</a>
+          <a href="#robotics" class="pill-nav-link">Projects</a>
+          <a href="#cad-studio" class="pill-nav-link">CAD Portfolio</a>
+          <button type="button" id="openResumeModalBtnNav" class="pill-nav-link pill-nav-btn">Resume</button>
+        </nav>
+
+        <!-- Right: Theme Toggle Circle + Let's Talk Pill -->
+        <div class="pill-right-actions">
+          <button id="themeToggle" class="circle-icon-btn" aria-label="Toggle Dark/Light Theme" title="Toggle Dark / Light Mode">
+            <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+            <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </button>
+
+          <a href="#contact" class="lets-talk-pill">
+            <span>Let's Talk</span>
+            <span class="arrow-ne">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Centered Sub-header Status Line right under the pill navbar -->
+      <div class="sub-header-status mono-text">
+        <span class="status-dot pulse"></span>
+        <span>Taking on robotics &amp; mechatronics roles &nbsp;/&nbsp; <strong>BEng 2026</strong></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- PANORAMIC 3D SLIDING CAD HERO SECTION (No portrait image; panoramic sliding CAD renders + Streamlines) -->
+    <section class="pano-hero-section">
+      <!-- Subtle Engineering Streamline SVG Waves in Background (Matching Reference Image) -->
+      <svg class="hero-streamlines" viewBox="0 0 1440 700" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" preserveAspectRatio="none">
+        <path d="M-100 110 C 320 95, 780 130, 1540 105" stroke="rgba(56, 189, 248, 0.14)" stroke-width="1" />
+        <path d="M-100 220 C 380 200, 860 240, 1540 215" stroke="rgba(56, 189, 248, 0.12)" stroke-width="1" />
+        <path d="M-100 475 C 340 465, 760 515, 1120 445 C 1290 415, 1420 440, 1540 450" stroke="rgba(45, 212, 191, 0.25)" stroke-width="1.2" />
+        <path d="M-100 540 C 320 535, 810 560, 1140 520 C 1310 500, 1430 525, 1540 530" stroke="rgba(56, 189, 248, 0.2)" stroke-width="1.1" />
+        <path d="M-100 605 C 400 600, 920 620, 1540 595" stroke="rgba(56, 189, 248, 0.15)" stroke-width="1" />
+      </svg>
+      <!-- 3D Curved Panoramic Sliding CAD Ribbon -->
+      <div class="pano-stage" aria-label="Panoramic Sliding 3D CAD Showcase">
+        <div class="pano-fade pano-fade-left" aria-hidden="true"></div>
+        <div class="pano-fade pano-fade-right" aria-hidden="true"></div>
+
+        <div class="pano-perspective">
+          <div class="pano-track" id="panoTrack">
+            <!-- Set 1 of CAD & Circuit Renders -->
+            <div class="pano-card open-lightbox" data-src="Autonomous Vehicle.JPG" data-caption="Autonomous Vehicle Prototype — SolidWorks 3D Assembly">
+              <img src="Autonomous Vehicle.JPG" alt="Autonomous Vehicle CAD" />
+              <span class="pano-tag mono-text">Autonomous Vehicle // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Robot arm.jpg" data-caption="6-DOF Industrial Robotic Arm — CATIA V5">
+              <img src="Robot arm.jpg" alt="6-DOF Robotic Arm CAD" />
+              <span class="pano-tag mono-text">6-DOF Robotic Arm // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 120526.png" data-caption="Industrial Globe Valve — Half-Section Cutaway View">
+              <img src="Screenshot 2026-11-25 120526.png" alt="Globe Valve Section Cutaway" />
+              <span class="pano-tag mono-text">Globe Valve Cutaway // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Dorian.jpg" data-caption="Dorian Quadruped Walking Robot Assembly">
+              <img src="Dorian.jpg" alt="Dorian Quadruped Robot" />
+              <span class="pano-tag mono-text">Dorian Quadruped // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 120712.png" data-caption="Mechanical Lead-Screw Scissor Jack Assembly">
+              <img src="Screenshot 2026-11-25 120712.png" alt="Mechanical Scissor Jack" />
+              <span class="pano-tag mono-text">Lead-Screw Scissor Jack // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="D rone.jpg" data-caption="Quadcopter UAV Airframe Assembly">
+              <img src="D rone.jpg" alt="Quadcopter UAV Airframe" />
+              <span class="pano-tag mono-text">Quadcopter UAV // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 120932.png" data-caption="Over-Center Vertical Toggle Clamp Assembly">
+              <img src="Screenshot 2026-11-25 120932.png" alt="Over-Center Toggle Clamp" />
+              <span class="pano-tag mono-text">Toggle Clamp // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="proteus.png" data-caption="Autonomous Vehicle Proteus HIL Circuit Schematic (Arduino Uno, L298N, HC-SR04, LM393 IR, MPX4115 TPMS)">
+              <img src="proteus.png" alt="Proteus Circuit Schematic" />
+              <span class="pano-tag mono-text">Proteus HIL Schematic // Embedded C</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 121553.png" data-caption="Lightweight Ribbed Aerospace Hinge Bracket">
+              <img src="Screenshot 2026-11-25 121553.png" alt="Aerospace Hinge Bracket" />
+              <span class="pano-tag mono-text">Aerospace Bracket // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 121524.png" data-caption="Industrial Dual-Tower Process Tank Skid & Piping">
+              <img src="Screenshot 2026-11-25 121524.png" alt="Industrial Process Tank Skid" />
+              <span class="pano-tag mono-text">Process Tank Skid // CATIA V5</span>
+            </div>
+
+            <!-- Set 2 (Duplicate for Seamless Infinite Panoramic Sliding Loop) -->
+            <div class="pano-card open-lightbox" data-src="Autonomous Vehicle.JPG" data-caption="Autonomous Vehicle Prototype — SolidWorks 3D Assembly" aria-hidden="true">
+              <img src="Autonomous Vehicle.JPG" alt="" />
+              <span class="pano-tag mono-text">Autonomous Vehicle // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Robot arm.jpg" data-caption="6-DOF Industrial Robotic Arm — CATIA V5" aria-hidden="true">
+              <img src="Robot arm.jpg" alt="" />
+              <span class="pano-tag mono-text">6-DOF Robotic Arm // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 120526.png" data-caption="Industrial Globe Valve — Half-Section Cutaway View" aria-hidden="true">
+              <img src="Screenshot 2026-11-25 120526.png" alt="" />
+              <span class="pano-tag mono-text">Globe Valve Cutaway // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Dorian.jpg" data-caption="Dorian Quadruped Walking Robot Assembly" aria-hidden="true">
+              <img src="Dorian.jpg" alt="" />
+              <span class="pano-tag mono-text">Dorian Quadruped // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 120712.png" data-caption="Mechanical Lead-Screw Scissor Jack Assembly" aria-hidden="true">
+              <img src="Screenshot 2026-11-25 120712.png" alt="" />
+              <span class="pano-tag mono-text">Lead-Screw Scissor Jack // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="D rone.jpg" data-caption="Quadcopter UAV Airframe Assembly" aria-hidden="true">
+              <img src="D rone.jpg" alt="" />
+              <span class="pano-tag mono-text">Quadcopter UAV // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 120932.png" data-caption="Over-Center Vertical Toggle Clamp Assembly" aria-hidden="true">
+              <img src="Screenshot 2026-11-25 120932.png" alt="" />
+              <span class="pano-tag mono-text">Toggle Clamp // SolidWorks</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="proteus.png" data-caption="Autonomous Vehicle Proteus HIL Circuit Schematic" aria-hidden="true">
+              <img src="proteus.png" alt="" />
+              <span class="pano-tag mono-text">Proteus HIL Schematic // Embedded C</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 121553.png" data-caption="Lightweight Ribbed Aerospace Hinge Bracket" aria-hidden="true">
+              <img src="Screenshot 2026-11-25 121553.png" alt="" />
+              <span class="pano-tag mono-text">Aerospace Bracket // CATIA V5</span>
+            </div>
+            <div class="pano-card open-lightbox" data-src="Screenshot 2026-11-25 121524.png" data-caption="Industrial Dual-Tower Process Tank Skid & Piping" aria-hidden="true">
+              <img src="Screenshot 2026-11-25 121524.png" alt="" />
+              <span class="pano-tag mono-text">Process Tank Skid // CATIA V5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Split Typography Layout (Matching Reference Design: Left Bold Sans Title + Dark-Blue Pill CTA, Right Engineering Chain Quote + Handwritten Signature) -->
+      <div class="container pano-hero-bottom">
+        <div class="pano-bottom-left">
+          <div class="pano-greeting mono-text">HI, I'M RICHARD</div>
+          <h1 class="pano-main-title">
+            Mechatronics<br />
+            Engineer
+          </h1>
+          <div class="pano-cta-row">
+            <a href="#robotics" class="pill-cta-btn">
+              <span class="pill-cta-icon">→</span>
+              <span class="pill-cta-text">Explore projects</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pano-bottom-right">
+          <p class="pano-quote">
+            “I work across the full mechatronics engineering chain—from <strong>SolidWorks &amp; CATIA V5</strong> 3D assemblies and <strong>Proteus HIL circuit simulation</strong> to <strong>Embedded C sensor fusion</strong>, verifying every subsystem before deployment.”
+          </p>
+          <div class="pano-signature">Richard Joshua</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: FLAGSHIP ROBOTICS & AUTONOMOUS SYSTEMS -->
+    <section id="robotics" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow mono-text">// 01. AUTONOMOUS_SYSTEMS_&amp;_ROBOTICS</div>
+          <h2 class="section-title">Flagship Robotics &amp; Embedded Projects</h2>
+          <p class="section-subtitle">
+            Hardware-in-the-loop engineering combining 3D mechanical assemblies, multi-sensor fusion, Proteus circuit simulation, and deterministic Embedded C firmware.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Autonomous Vehicle Prototype (With SolidWorks CAD + proteus.png + FinalProjectCodewithTpms.ino + .pdsprj) -->
+          <article class="project-card glass-panel featured-project">
+            <div class="project-media" id="avCardMedia">
+              <img id="avCardImg" src="Autonomous Vehicle.JPG" alt="Autonomous Vehicle Prototype CAD Assembly" loading="lazy" />
+              <div class="media-overlay">
+                <div class="av-media-top-bar">
+                  <span class="badge mono-text">CAPSTONE // 2025–2026</span>
+                  <div class="av-media-switcher mono-text">
+                    <button type="button" class="av-view-pill active" data-img="Autonomous Vehicle.JPG" data-caption="Autonomous Vehicle Prototype — Transparent Acrylic Twin-Deck Chassis, Ultrasonic Front Array, LM393 IR Lane Sensors, and Embedded Controller.">
+                      3D CAD Render
+                    </button>
+                    <button type="button" class="av-view-pill" data-img="proteus.png" data-caption="Autonomous Vehicle Proteus Circuit Schematic — Arduino Uno (ATmega328P), L298N Dual H-Bridge, HC-SR04 Ultrasonic, Dual LM393 IR Sensors, MPX4115 TPMS Transducer & 16x2 LCD.">
+                      Proteus Schematic
+                    </button>
+                  </div>
+                </div>
+                <button class="btn-icon open-lightbox" id="avCardLightboxBtn" data-src="Autonomous Vehicle.JPG" data-caption="Autonomous Vehicle Prototype — Transparent Acrylic Twin-Deck Chassis, Ultrasonic Front Array, LM393 IR Lane Sensors, and Embedded Controller.">
+                  Inspect Full Resolution
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mono-text">
+                <span>SolidWorks</span>
+                <span>Embedded C (.ino)</span>
+                <span>Proteus (.pdsprj)</span>
+                <span>MPX4115 TPMS</span>
+              </div>
+              <h3 class="project-title">Autonomous Vehicle</h3>
+              <p class="project-desc">
+                Engineered a scale autonomous vehicle integrating real-time obstacle detection, smart braking, lane tracking, and tire pressure monitoring (TPMS) on a 16x2 LCD.
+              </p>
+              <ul class="project-highlights">
+                <li><strong>Multi-Sensor Fusion:</strong> Ultrasonic sensor (<code>D4/D7</code>) for <code>18 cm</code> smart braking + buzzer alarm (<code>D12</code>), dual <code>LM393</code> IR sensors (<code>D2/D3</code>) for differential lane tracking, and <code>MPX4115</code> pressure sensor (<code>A0</code>) for live PSI telemetry.</li>
+                <li><strong>Control &amp; Navigation:</strong> Programmed closed-loop L298N H-bridge motor control and intelligent turning logic in Embedded C, validated in Proteus prior to hardware deployment.</li>
+              </ul>
+
+              <!-- Attached Project Resource Files under Autonomous Vehicle -->
+              <div class="project-files-bar mono-text">
+                <button type="button" id="openCodeModalBtn" class="file-chip file-chip-primary">
+                  <span>📄 View Code: FinalProjectCodewithTpms.ino</span>
+                </button>
+                <button type="button" class="file-chip open-lightbox" data-src="proteus.png" data-caption="Autonomous Vehicle Proteus Circuit Schematic (proteus.png)">
+                  <span>🔌 View Circuit: proteus.png</span>
+                </button>
+                <a href="FinalProjectCodewithTpms/FinalProjectCodewithTpms.ino" download class="file-chip">
+                  <span>⬇ .INO Code</span>
+                </a>
+                <a href="Final Project Schematics.pdsprj" download class="file-chip">
+                  <span>⬇ Proteus .PDSPRJ</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Articulated Robotic Arm -->
+          <article class="project-card glass-panel">
+            <div class="project-media">
+              <img src="Robot arm.jpg" alt="Articulated Robotic Arm Manipulator" loading="lazy" />
+              <div class="media-overlay">
+                <span class="badge mono-text">CATIA V5 // KINEMATICS</span>
+                <button class="btn-icon open-lightbox" data-src="Robot arm.jpg" data-caption="Multi-Axis Articulated Robotic Arm — Shaded & Wireframe Kinematic Manipulator Assembly with Precision End-Effector Gripper.">
+                  Inspect Full Resolution
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mono-text">
+                <span>CATIA V5</span>
+                <span>Servo Kinematics</span>
+                <span>End-Effector Design</span>
+              </div>
+              <h3 class="project-title">Multi-Axis Industrial Robotic Manipulator</h3>
+              <p class="project-desc">
+                Designed a heavy-duty articulated robotic arm assembly featuring a bolted rotary base turret, dual-link shoulder/elbow actuation, wrist pitch/roll joints, and a dual-jaw parallel mechanical gripper.
+              </p>
+              <ul class="project-highlights">
+                <li>Modeled complete structural gussets, bearing housings, and rear actuator counterbalance in CATIA V5.</li>
+                <li>Available in both shaded metallic render and full B-Rep engineering edge wireframe inspection modes in the CAD Studio below.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3: Dorian Quadruped Robot -->
+          <article class="project-card glass-panel">
+            <div class="project-media">
+              <img src="Dorian.jpg" alt="Dorian Quadruped Walking Robot" loading="lazy" />
+              <div class="media-overlay">
+                <span class="badge mono-text">LOCOMOTION // CAD</span>
+                <button class="btn-icon open-lightbox" data-src="Dorian.jpg" data-caption="Dorian Quadruped Robot — Four-Legged Servo-Actuated Walking Mechanism with Spherical Foot Contacts.">
+                  Inspect Full Resolution
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mono-text">
+                <span>Quadruped Kinematics</span>
+                <span>Servo Brackets</span>
+                <span>Linkage Design</span>
+              </div>
+              <h3 class="project-title">"Dorian" Quadruped Walking Robot</h3>
+              <p class="project-desc">
+                3D mechanical assembly of a four-legged walking robot platform engineered around a central controller enclosure and four independent multi-link servo leg assemblies.
+              </p>
+              <ul class="project-highlights">
+                <li>Features spherical point-contact feet for multi-terrain stability and custom C-bracket hip/knee servo mounts.</li>
+                <li>Designed for static and dynamic gait prototyping and microcontroller PWM servo synchronization.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 4: Quadcopter UAV Airframe -->
+          <article class="project-card glass-panel">
+            <div class="project-media">
+              <img src="D rone.jpg" alt="Quadcopter Drone Airframe CAD" loading="lazy" />
+              <div class="media-overlay">
+                <span class="badge mono-text">AEROSPACE // UAV</span>
+                <button class="btn-icon open-lightbox" data-src="D rone.jpg" data-caption="Quadcopter UAV Airframe — Octagonal Avionics Hub with Swept Motor Booms and Two-Blade Rotor Assemblies.">
+                  Inspect Full Resolution
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mono-text">
+                <span>UAV Airframe</span>
+                <span>Aerospace CAD</span>
+                <span>Propulsion Mounts</span>
+              </div>
+              <h3 class="project-title">Quadcopter UAV Airframe Assembly</h3>
+              <p class="project-desc">
+                Designed a symmetric quadrotor unmanned aerial vehicle (UAV) frame featuring a bolted octagonal central avionics bay, contoured structural arms, and brushless rotor-propeller sub-assemblies.
+              </p>
+              <ul class="project-highlights">
+                <li>Informed by hands-on fixed-wing and rotary-wing maintenance experience at 307 Executive Airlift Group.</li>
+                <li>Optimized arm root fillets to reduce stress concentration and vibration transfer to flight sensors.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 5: Embedded C Control & Proteus Sensor Logic Simulations (Now featuring proteus.png visual header like the cards above!) -->
+          <article class="project-card glass-panel">
+            <div class="project-media">
+              <img src="proteus.png" alt="Proteus Microcontroller & Sensor Circuit Simulation" loading="lazy" />
+              <div class="media-overlay">
+                <span class="badge mono-text">FIRMWARE &amp; HIL // 2024–2025</span>
+                <button class="btn-icon open-lightbox" data-src="proteus.png" data-caption="Proteus 8 Professional Circuit Simulation — ATmega328P Microcontroller, L298N Dual Motor Driver, HC-SR04 Ultrasonic, Dual LM393 IR Sensors, MPX4115 Pressure Sensor & LM016L LCD.">
+                  Inspect Full Resolution
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mono-text">
+                <span>Embedded C</span>
+                <span>Proteus Simulation</span>
+                <span>HIL Testing</span>
+              </div>
+              <h3 class="project-title">Embedded C Control &amp; Sensor Logic Simulations</h3>
+              <p class="project-desc">
+                Developed modular C firmware suites implementing deterministic state machines, sensor logic simulations, and hardware-in-the-loop (HIL) validation in Proteus.
+              </p>
+              <ul class="project-highlights">
+                <li><strong>Modular Firmware Architecture:</strong> Clean separation between low-level register/GPIO drivers and high-level control loop decisions.</li>
+                <li><strong>Pre-Hardware Verification:</strong> Simulated ultrasonic, IR, and pressure transducer fault conditions prior to PCB/breadboard deployment.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 6: Automated Color-Sorting Gate Mechanism (With Visual CAD/Actuation Header matching the cards above) -->
+          <article class="project-card glass-panel">
+            <div class="project-media">
+              <img src="Screenshot 2026-11-25 121324.png" alt="Automated Servo Actuation & Gate Mechanism CAD" loading="lazy" />
+              <div class="media-overlay">
+                <span class="badge mono-text">EMBEDDED ACTUATION // 2025</span>
+                <button class="btn-icon open-lightbox" data-src="Screenshot 2026-11-25 121324.png" data-caption="Automated Servo Actuation & Kinematic Mechanism — Optical Target Classification & Microcontroller Servo Gate Control.">
+                  Inspect Full Resolution
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-tags mono-text">
+                <span>Optical Target Detection</span>
+                <span>Servo Actuation</span>
+                <span>Microcontroller Logic</span>
+              </div>
+              <h3 class="project-title">Automated Color-Sorting Gate Mechanism</h3>
+              <p class="project-desc">
+                Designed and built a real-time optical detection and physical sorting mechanism capable of identifying target color signatures (green) to trigger automated gate actuation.
+              </p>
+              <ul class="project-highlights">
+                <li><strong>Real-Time Optical Sensing:</strong> Calibrated color thresholding pipeline for low-latency target classification.</li>
+                <li><strong>Deterministic Servo Control:</strong> Integrated a precision servo-motor gate linkage with microcontroller timing logic for accurate opening and closing cycles.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: INTERACTIVE MULTI-ANGLE 3D CAD STUDIO -->
+    <section id="cad-studio" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow mono-text">// 02. INTERACTIVE_MULTI-ANGLE_CAD_STUDIO</div>
+          <h2 class="section-title">Precision Mechanical &amp; Industrial CAD Gallery</h2>
+          <p class="section-subtitle">
+            Select an engineering assembly below and switch dynamically between <strong>Shaded Render</strong>, <strong>Section Cutaway</strong>, <strong>Wireframe / Hidden-Line</strong>, and <strong>Orthographic Elevation</strong> views.
+          </p>
+        </div>
+
+        <!-- Interactive Multi-Angle CAD Workbench -->
+        <div class="cad-workbench glass-panel">
+          <!-- Left Sidebar: Assembly Selector -->
+          <div class="workbench-sidebar">
+            <div class="sidebar-label mono-text">SELECT CAD ASSEMBLY</div>
+            <div class="assembly-list" role="tablist" aria-label="CAD Assemblies">
+              <button class="assembly-tab active" data-assembly="valve" role="tab" aria-selected="true">
+                <span class="tab-index mono-text">01</span>
+                <div class="tab-info">
+                  <span class="tab-name">Industrial Globe Valve</span>
+                  <span class="tab-meta mono-text">3 Views • Section Cutaway</span>
+                </div>
+              </button>
+
+              <button class="assembly-tab" data-assembly="jack" role="tab" aria-selected="false">
+                <span class="tab-index mono-text">02</span>
+                <div class="tab-info">
+                  <span class="tab-name">Mechanical Scissor Jack</span>
+                  <span class="tab-meta mono-text">3 Views • Lead Screw Kinematics</span>
+                </div>
+              </button>
+
+              <button class="assembly-tab" data-assembly="clamp" role="tab" aria-selected="false">
+                <span class="tab-index mono-text">03</span>
+                <div class="tab-info">
+                  <span class="tab-name">Over-Center Toggle Clamp</span>
+                  <span class="tab-meta mono-text">3 Views • Shaded / HLR / X-Ray</span>
+                </div>
+              </button>
+
+              <button class="assembly-tab" data-assembly="robotarm" role="tab" aria-selected="false">
+                <span class="tab-index mono-text">04</span>
+                <div class="tab-info">
+                  <span class="tab-name">6-DOF Robotic Arm</span>
+                  <span class="tab-meta mono-text">2 Views • Shaded &amp; B-Rep Edges</span>
+                </div>
+              </button>
+
+              <button class="assembly-tab" data-assembly="roboticsfleet" role="tab" aria-selected="false">
+                <span class="tab-index mono-text">05</span>
+                <div class="tab-info">
+                  <span class="tab-name">Autonomous Robotics Fleet</span>
+                  <span class="tab-meta mono-text">4 Views • Rover, Proteus, Quadruped, UAV</span>
+                </div>
+              </button>
+
+              <button class="assembly-tab" data-assembly="industrial" role="tab" aria-selected="false">
+                <span class="tab-index mono-text">06</span>
+                <div class="tab-info">
+                  <span class="tab-name">Industrial Plant &amp; Aero Bracket</span>
+                  <span class="tab-meta mono-text">4 Models • Process &amp; Structural</span>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Center/Right: Interactive Viewport & View Mode Switcher -->
+          <div class="workbench-main">
+            <div class="workbench-toolbar">
+              <div class="toolbar-left">
+                <span class="mono-text toolbar-title" id="cadActiveTitle">INDUSTRIAL FLANGED GLOBE VALVE ASSEMBLY</span>
+                <span class="toolbar-software mono-text" id="cadActiveSoftware">SOLIDWORKS // PARAMETRIC ASSEMBLY</span>
+              </div>
+              <!-- Dynamic View Mode Buttons injected by JS -->
+              <div class="view-mode-group" id="cadViewModeButtons" role="group" aria-label="CAD View Modes"></div>
+            </div>
+
+            <div class="workbench-stage">
+              <img id="cadStageImage" src="Screenshot 2026-11-25 120526.png" alt="CAD Assembly Viewport" class="stage-image" />
+              <button class="stage-zoom-btn mono-text open-lightbox" id="cadStageZoomBtn" data-src="Screenshot 2026-11-25 120526.png" data-caption="Industrial Globe Valve — Section Cutaway View">
+                [ + FULLSCREEN INSPECT ]
+              </button>
+            </div>
+
+            <div class="workbench-footer">
+              <div class="cad-spec-box">
+                <span class="spec-label mono-text">ACTIVE VIEW MODE</span>
+                <span class="spec-val mono-text" id="cadActiveViewLabel">Half-Section Cutaway (Internal Plug &amp; Seat)</span>
+              </div>
+              <div class="cad-spec-box">
+                <span class="spec-label mono-text">ENGINEERING NOTES</span>
+                <p class="spec-notes" id="cadActiveNotes">
+                  Bolted bonnet globe valve with bronze body, rising threaded stem, handwheel actuator, and blue section-plane cutaway exposing internal fluid passage and valve plug sealing geometry.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: AUTONOMOUS SENSOR FUSION & CONTROL ARCHITECTURE -->
+    <section id="architecture" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow mono-text">// 03. HARDWARE_SOFTWARE_INTEGRATION</div>
+          <h2 class="section-title">Autonomous Sensor Fusion &amp; Control Architecture</h2>
+          <p class="section-subtitle">
+            How mechanical structure, multi-modal sensing, deterministic Embedded C control loops, and operator telemetry interfaces work together.
+          </p>
+        </div>
+
+        <div class="arch-diagram glass-panel">
+          <div class="arch-column">
+            <div class="arch-col-header mono-text">01 // SENSING LAYER</div>
+            <div class="arch-node">
+              <div class="node-title">HC-SR04 Ultrasonic Array</div>
+              <div class="node-detail mono-text">Time-of-Flight Forward Obstacle Ranging &amp; Smart Braking Trigger</div>
+            </div>
+            <div class="arch-node">
+              <div class="node-title">LM393 Dual Infrared (IR)</div>
+              <div class="node-detail mono-text">Differential Optical Reflectance for Real-Time Lane Boundary Tracking</div>
+            </div>
+            <div class="arch-node">
+              <div class="node-title">MPX4115 Pressure Transducer</div>
+              <div class="node-detail mono-text">Analog Pneumatic / Tire Pressure Telemetry Monitoring</div>
+            </div>
+          </div>
+
+          <div class="arch-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <span class="connector-tag mono-text">ADC / GPIO / PWM</span>
+          </div>
+
+          <div class="arch-column arch-core">
+            <div class="arch-col-header mono-text">02 // EMBEDDED C CORE</div>
+            <div class="arch-node core-node">
+              <div class="node-title">Deterministic Control Loop</div>
+              <div class="node-detail mono-text">
+                • Multi-Sensor Fusion &amp; Debouncing<br />
+                • Closed-Loop Path Correction Logic<br />
+                • Priority Collision Avoidance Interrupts<br />
+                • Validated via Proteus HIL Simulation
+              </div>
+            </div>
+          </div>
+
+          <div class="arch-connector" aria-hidden="true">
+            <div class="connector-line"></div>
+            <span class="connector-tag mono-text">ACTUATION &amp; UI</span>
+          </div>
+
+          <div class="arch-column">
+            <div class="arch-col-header mono-text">03 // ACTUATION &amp; TELEMETRY</div>
+            <div class="arch-node">
+              <div class="node-title">Drive &amp; Steering Actuators</div>
+              <div class="node-detail mono-text">Differential Wheel PWM Speed Control &amp; Smart Braking</div>
+            </div>
+            <div class="arch-node">
+              <div class="node-title">Servo Gate / Manipulator</div>
+              <div class="node-detail mono-text">Precision Angular Positioning for Sorting &amp; Multi-DOF Links</div>
+            </div>
+            <div class="arch-node">
+              <div class="node-title">16x2 LCD &amp; Web Operator UI</div>
+              <div class="node-detail mono-text">Real-Time Onboard LCD Telemetry &amp; HTML5/CSS3 Dashboards</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: ENGINEERING EXPERIENCE & LEADERSHIP -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow mono-text">// 04. FIELD_EXPERIENCE_&amp;_EDUCATION</div>
+          <h2 class="section-title">Engineering Experience &amp; Education</h2>
+          <p class="section-subtitle">
+            Proven track record across military/executive aircraft maintenance, mechanical prototype fabrication, front-end interfaces, and clinical data systems.
+          </p>
+        </div>
+
+        <div class="timeline-layout">
+          <div class="timeline-column">
+            <h3 class="column-heading mono-text">TECHNICAL &amp; ENGINEERING ROLES</h3>
+            <div class="timeline">
+              <!-- Role 1 -->
+              <div class="timeline-item glass-panel">
+                <div class="timeline-meta mono-text">
+                  <span class="timeline-date">APR 2025 – PRESENT</span>
+                  <span class="timeline-loc">NNAMDI AZIKIWE INT'L AIRPORT, ABUJA</span>
+                </div>
+                <h4 class="timeline-role">Aircraft Maintenance Intern</h4>
+                <div class="timeline-org">307 Executive Airlift Group (EAG)</div>
+                <ul class="timeline-list">
+                  <li>Assist certified aerospace technicians with scheduled inspections, diagnostics, and mechanical maintenance on fixed-wing aircraft and helicopter systems.</li>
+                  <li>Enforce military-standard tool control, calibration tracking, and <strong>Foreign Object Damage (FOD)</strong> prevention protocols critical to high-reliability electromechanical operations.</li>
+                  <li>Completed structured technical training in aviation theory, propulsion fundamentals, and integrated aircraft subsystems.</li>
+                </ul>
+              </div>
+
+              <!-- Role 2 -->
+              <div class="timeline-item glass-panel">
+                <div class="timeline-meta mono-text">
+                  <span class="timeline-date">SEP 2026 – PRESENT</span>
+                  <span class="timeline-loc">GWAGWALADA, ABUJA</span>
+                </div>
+                <h4 class="timeline-role">Part-Time Data Entry &amp; Analysis Staff</h4>
+                <div class="timeline-org">Cardiovascular Research Center</div>
+                <ul class="timeline-list">
+                  <li>Manage structured clinical datasets across 5 states in Nigeria using <strong>REDCap</strong>, supporting statistical data cleaning and analytical reporting.</li>
+                </ul>
+              </div>
+
+              <!-- Role 3 -->
+              <div class="timeline-item glass-panel">
+                <div class="timeline-meta mono-text">
+                  <span class="timeline-date">MAR 2025 – MAY 2025</span>
+                  <span class="timeline-loc">NIGERIA</span>
+                </div>
+                <h4 class="timeline-role">Front-End Developer Intern</h4>
+                <div class="timeline-org">Industrial Training Fund (ITF)</div>
+                <ul class="timeline-list">
+                  <li>Developed responsive web interfaces using <strong>HTML5</strong> and <strong>CSS3</strong>, building foundational UI skills applicable to web-based robotics dashboards and operator control panels.</li>
+                </ul>
+              </div>
+
+              <!-- Role 4 -->
+              <div class="timeline-item glass-panel">
+                <div class="timeline-meta mono-text">
+                  <span class="timeline-date">JUL 2023 – AUG 2023</span>
+                  <span class="timeline-loc">OMU-ARAN, KWARA STATE</span>
+                </div>
+                <h4 class="timeline-role">Student Workshop Intern (SWEP)</h4>
+                <div class="timeline-org">Landmark University</div>
+                <ul class="timeline-list">
+                  <li>Collaborated within an engineering team to design, fabricate, and assemble mechanical prototypes including a <strong>fluidized bed dryer</strong> and a <strong>hammer mill</strong>.</li>
+                  <li>Produced 2D CAD technical drawings in <strong>AutoCAD</strong> and delivered engineering design presentations to faculty and senior engineers.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education, Leadership & Certifications Column -->
+          <div class="timeline-column">
+            <h3 class="column-heading mono-text">EDUCATION &amp; LEADERSHIP</h3>
+
+            <div class="edu-card glass-panel">
+              <div class="timeline-meta mono-text">
+                <span class="timeline-date">2021 – 2026</span>
+                <span class="timeline-loc">OMU-ARAN, KWARA STATE</span>
+              </div>
+              <h4 class="timeline-role">Bachelor of Engineering (B.Eng.) in Mechatronics Engineering</h4>
+              <div class="timeline-org">Landmark University</div>
+              <p class="edu-focus">
+                <strong>Relevant Focus:</strong> Robotics, Autonomous Systems, Control Structures, Embedded Microcontrollers, Sensor Integration, and 3D CAD Modeling.
+              </p>
+            </div>
+
+            <div class="edu-card glass-panel">
+              <div class="timeline-meta mono-text">
+                <span class="timeline-date">2023 – 2026</span>
+                <span class="timeline-loc">LANDMARK UNIVERSITY</span>
+              </div>
+              <h4 class="timeline-role">Logistics &amp; Operations Leadership</h4>
+              <div class="timeline-org">LUMESA &amp; Student Welfare Committee</div>
+              <p class="edu-focus">
+                Led a <strong>24-member logistics team</strong> managing weekly campus-wide intake and distribution of 70–100 packages with <strong>100% inventory accountability</strong>, alongside coordinating operations for <strong>850+ attendee</strong> university events.
+              </p>
+            </div>
+
+            <h3 class="column-heading mono-text cert-heading">CERTIFICATIONS &amp; CREDENTIALS</h3>
+            <div class="cert-grid">
+              <div class="cert-card glass-panel">
+                <span class="cert-issuer mono-text">AIRBUS &amp; SPRINGPOD</span>
+                <h5 class="cert-name">Aerospace Work Experience in Partnership with Airbus</h5>
+              </div>
+              <div class="cert-card glass-panel">
+                <span class="cert-issuer mono-text">SOURCECAD</span>
+                <h5 class="cert-name">SolidWorks Essentials</h5>
+              </div>
+              <div class="cert-card glass-panel">
+                <span class="cert-issuer mono-text">ANTHROPIC</span>
+                <h5 class="cert-name">AI Fluency for Students</h5>
+              </div>
+              <div class="cert-card glass-panel">
+                <span class="cert-issuer mono-text">UDEMY</span>
+                <h5 class="cert-name">Project Management &amp; Introduction to Risk Management</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TECHNICAL SKILLS MATRIX -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow mono-text">// 05. TECHNICAL_SPECIFICATIONS</div>
+          <h2 class="section-title">Engineering &amp; Software Stack</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card glass-panel">
+            <div class="skill-icon mono-text">[CAD / CAE]</div>
+            <h3 class="skill-title">3D CAD &amp; Simulation</h3>
+            <div class="skill-pills">
+              <span>SolidWorks</span>
+              <span>CATIA V5</span>
+              <span>AutoCAD (2D/3D)</span>
+              <span>Proteus (Circuit &amp; MCU Sim)</span>
+              <span>MATLAB</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-icon mono-text">[HW / ROB]</div>
+            <h3 class="skill-title">Hardware &amp; Robotics</h3>
+            <div class="skill-pills">
+              <span>Ultrasonic Sensors</span>
+              <span>LM393 Infrared (IR)</span>
+              <span>MPX4115 Pressure Sensor</span>
+              <span>Servo Motor Actuation</span>
+              <span>Microcontroller Logic</span>
+              <span>Hardware Debugging</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-icon mono-text">[FW / WEB]</div>
+            <h3 class="skill-title">Programming &amp; Interfaces</h3>
+            <div class="skill-pills">
+              <span>Embedded C</span>
+              <span>Modular Firmware</span>
+              <span>Closed-Loop Control</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>REDCap Data Systems</span>
+            </div>
+          </div>
+
+          <div class="skill-card glass-panel">
+            <div class="skill-icon mono-text">[AERO / AI]</div>
+            <h3 class="skill-title">Aviation Safety &amp; AI Tooling</h3>
+            <div class="skill-pills">
+              <span>Aircraft &amp; Helicopter Maintenance</span>
+              <span>FOD Prevention</span>
+              <span>Tool Calibration &amp; Control</span>
+              <span>AI Fluency Certified</span>
+              <span>Prompt Engineering</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: CONTACT & DIRECT LINKS -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card glass-panel">
+          <div class="contact-info">
+            <div class="section-eyebrow mono-text">// 06. INITIALIZE_CONNECTION</div>
+            <h2 class="section-title">Let's Build Autonomous Systems Together</h2>
+            <p class="contact-desc">
+              Currently seeking a <strong>Robotics Engineering Internship</strong> or graduate Mechatronics role where I can contribute to mechanical CAD design, hardware-software integration, and field testing of robotic and aerospace systems.
+            </p>
+
+            <div class="contact-links">
+              <a href="mailto:richardjoshua543@gmail.com" class="contact-item">
+                <span class="contact-label mono-text">EMAIL</span>
+                <span class="contact-val">richardjoshua543@gmail.com</span>
+              </a>
+              <a href="tel:+2349118126621" class="contact-item">
+                <span class="contact-label mono-text">PHONE</span>
+                <span class="contact-val">+234 911 812 6621</span>
+              </a>
+              <a href="https://www.linkedin.com/in/richard-joshua-783479286" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-label mono-text">LINKEDIN</span>
+                <span class="contact-val">linkedin.com/in/richard-joshua-783479286</span>
+              </a>
+              <a href="https://github.com/joshuarichard" target="_blank" rel="noopener" class="contact-item">
+                <span class="contact-label mono-text">GITHUB</span>
+                <span class="contact-val">github.com/joshuarichard</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-cta-box">
+            <div class="cta-box-inner">
+              <span class="mono-text cta-tag">CURRICULUM VITAE // PDF</span>
+              <h3>Official Robotics Engineering Resume</h3>
+              <p>Download or inspect the complete 2-page engineering resume with full project and aviation internship details.</p>
+              <div class="cta-buttons">
+                <a href="Richard_Joshua_Ojone_Robotics_Internship_Resume.pdf" download class="btn btn-primary">
+                  <span>Download Resume PDF</span>
+                </a>
+                <button type="button" id="openResumeModalBtnFooter" class="btn btn-glass">
+                  <span>Preview in Browser</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="mono-text">© 2026 RICHARD JOSHUA OJONE // MECHATRONICS &amp; ROBOTICS ENGINEERING</div>
+      <div class="footer-links mono-text">
+        <a href="#top">BACK_TO_TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL FOR FULL-RES CAD & PROTEUS INSPECTION -->
+  <div id="lightboxModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-content glass-panel">
+      <div class="modal-header">
+        <span class="mono-text" id="lightboxCaption">CAD_INSPECTION_VIEWPORT</span>
+        <button id="closeLightboxBtn" class="modal-close mono-text" aria-label="Close Fullscreen View">[ ESC / CLOSE ]</button>
+      </div>
+      <div class="modal-body">
+        <img id="lightboxImg" src="" alt="Fullscreen CAD Render" />
+      </div>
+    </div>
+  </div>
+
+  <!-- AUTONOMOUS VEHICLE FIRMWARE CODE MODAL (FinalProjectCodewithTpms.ino) -->
+  <div id="codeModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-content glass-panel">
+      <div class="modal-header">
+        <span class="mono-text">AUTONOMOUS VEHICLE FIRMWARE // FinalProjectCodewithTpms.ino</span>
+        <div class="modal-actions">
+          <button type="button" id="copyFirmwareBtn" class="btn btn-glass btn-sm mono-text">[ COPY CODE ]</button>
+          <a href="FinalProjectCodewithTpms/FinalProjectCodewithTpms.ino" download class="btn btn-primary btn-sm mono-text">Download .INO</a>
+          <a href="Final Project Schematics.pdsprj" download class="btn btn-outline btn-sm mono-text">Download .PDSPRJ</a>
+          <button id="closeCodeModalBtn" class="modal-close mono-text" aria-label="Close Code Viewer">[ ESC / CLOSE ]</button>
+        </div>
+      </div>
+      <div class="modal-body code-modal-body">
+        <pre class="firmware-pre mono-text"><code id="firmwareSourceCode">#include &lt;LiquidCrystal.h&gt;
+
+// Initialize LCD using our non-conflicting pins
+// RS, E, D4, D5, D6, D7
+LiquidCrystal lcd(A1, A2, A3, A4, A5, 13);
+
+// Pin Definitions
+const int leftIR = 2;
+const int rightIR = 3;
+const int trigPin = 4;
+const int echoPin = 7;
+const int buzzer = 12;
+const int tpmsPin = A0;
+
+// L298N Motor Pins
+const int ENA = 5;
+const int ENB = 6;
+const int IN1 = 8;
+const int IN2 = 9;
+const int IN3 = 10;
+const int IN4 = 11;
+
+// Thresholds
+const float LOW_PRESSURE_THRESHOLD = 15.0; // Adjusted for Proteus MPX4115 limits
+const int STOP_DISTANCE = 18;               // Smart braking distance in cm
+
+void setup() {
+  // Sensor &amp; Alarm Pins
+  pinMode(leftIR, INPUT);
+  pinMode(rightIR, INPUT);
+  pinMode(trigPin, OUTPUT);
+  pinMode(echoPin, INPUT);
+  pinMode(buzzer, OUTPUT);
+
+  // Motor Pins
+  pinMode(ENA, OUTPUT);
+  pinMode(ENB, OUTPUT);
+  pinMode(IN1, OUTPUT);
+  pinMode(IN2, OUTPUT);
+  pinMode(IN3, OUTPUT);
+  pinMode(IN4, OUTPUT);
+
+  lcd.begin(16, 2);
+  lcd.print("System Initializing");
+  delay(1500);
+  lcd.clear();
+}
+
+void loop() {
+  // 1. --- SMART BRAKING (ULTRASONIC) LOGIC ---
+  long duration;
+  int distance;
+  
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+  
+  duration = pulseIn(echoPin, HIGH);
+  distance = duration * 0.034 / 2; // Calculate distance in cm
+
+  // 2. --- TPMS LOGIC ---
+  int rawAnalog = analogRead(tpmsPin);
+  float voltage = rawAnalog * (5.0 / 1023.0);
+  float pressureKPA = ((voltage / 5.0) + 0.095) / 0.009;
+  float pressurePSI = pressureKPA * 0.145038;
+
+  // 3. --- VEHICLE MOVEMENT &amp; LANE FOLLOWING LOGIC ---
+  int leftState = digitalRead(leftIR);
+  int rightState = digitalRead(rightIR);
+
+  // Check for obstacle first (Smart Braking takes priority)
+  if (distance &gt; 0 &amp;&amp; distance &lt;= STOP_DISTANCE) {
+    stopVehicle();
+    digitalWrite(buzzer, HIGH); // Sound the alarm
+    
+    lcd.setCursor(0, 0);
+    lcd.print("Brake! Obj: ");
+    lcd.print(distance);
+    lcd.print("cm ");
+  } 
+  else {
+    digitalWrite(buzzer, LOW); // Turn off alarm
+    
+    // Lane tracking movement
+    if (leftState == LOW &amp;&amp; rightState == LOW) {
+      moveForward();
+    } else if (leftState == HIGH &amp;&amp; rightState == LOW) {
+      turnLeft();
+    } else if (leftState == LOW &amp;&amp; rightState == HIGH) {
+      turnRight();
+    } else {
+      stopVehicle(); // Both sensors off track or detecting a stop line
+    }
+
+    // Display TPMS data on line 1 if not braking
+    lcd.setCursor(0, 0);
+    lcd.print("Pres: ");
+    lcd.print(pressurePSI, 1);
+    lcd.print(" PSI   ");
+  }
+
+  // Display TPMS Status on line 2 consistently
+  lcd.setCursor(0, 1);
+  if (pressurePSI &lt; LOW_PRESSURE_THRESHOLD) {
+    lcd.print("TPMS: LOW!      ");
+  } else {
+    lcd.print("TPMS: NORMAL    ");
+  }
+
+  delay(100); // Responsive loop rate
+}
+
+// --- Motor Control Helper Functions ---
+void moveForward() {
+  analogWrite(ENA, 150); // Set speed (0-255)
+  analogWrite(ENB, 150);
+  digitalWrite(IN1, HIGH);   digitalWrite(IN2, LOW);
+  digitalWrite(IN3, HIGH);   digitalWrite(IN4, LOW);
+}
+
+void turnLeft() {
+  analogWrite(ENA, 120);
+  analogWrite(ENB, 120);
+  digitalWrite(IN1, LOW);    digitalWrite(IN2, HIGH); // Reverse left wheel
+  digitalWrite(IN3, HIGH);   digitalWrite(IN4, LOW);  // Forward right wheel
+}
+
+void turnRight() {
+  analogWrite(ENA, 120);
+  analogWrite(ENB, 120);
+  digitalWrite(IN1, HIGH);   digitalWrite(IN2, LOW);  // Forward left wheel
+  digitalWrite(IN3, LOW);    digitalWrite(IN4, HIGH); // Reverse right wheel
+}
+
+void stopVehicle() {
+  digitalWrite(IN1, LOW);    digitalWrite(IN2, LOW);
+  digitalWrite(IN3, LOW);    digitalWrite(IN4, LOW);
+}</code></pre>
+      </div>
+    </div>
+  </div>
+
+  <!-- RESUME PDF MODAL VIEWER -->
+  <div id="resumeModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-content modal-resume glass-panel">
+      <div class="modal-header">
+        <span class="mono-text">RICHARD_JOSHUA_OJONE_ROBOTICS_INTERNSHIP_RESUME.PDF</span>
+        <div class="modal-actions">
+          <a href="Richard_Joshua_Ojone_Robotics_Internship_Resume.pdf" download class="btn btn-primary btn-sm">Download PDF</a>
+          <button id="closeResumeBtn" class="modal-close mono-text" aria-label="Close Resume Viewer">[ ESC / CLOSE ]</button>
+        </div>
+      </div>
+      <div class="modal-body resume-frame-wrap">
+        <iframe src="Richard_Joshua_Ojone_Robotics_Internship_Resume.pdf" title="Richard Joshua Ojone Resume PDF" class="resume-iframe"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
