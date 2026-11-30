@@ -33,7 +33,7 @@ const CAD_ASSEMBLIES = {
   },
 
   jack: {
-    title: "MECHANICAL LEAD-SCREW SCISSOR JACK ASSEMBLY",
+    title: "CAR JACK ASSEMBLY",
     software: "SOLIDWORKS // KINEMATIC LINKAGE & POWER SCREW",
     views: [
       {
@@ -41,7 +41,7 @@ const CAD_ASSEMBLIES = {
         viewLabel: "Isometric Shaded Render with Floor Reflection",
         src: "Screenshot 2026-11-25 120712.png",
         notes:
-          "Four-bar symmetric pantograph scissor linkage actuated by a central acme lead screw, trunnion blocks (red), and swiveling load saddle (green)."
+          "Four-bar symmetric car jack linkage actuated by a central acme lead screw, trunnion blocks (red), and swiveling load saddle (green)."
       },
       {
         btnLabel: "Side Elevation",
@@ -145,8 +145,8 @@ const CAD_ASSEMBLIES = {
   },
 
   industrial: {
-    title: "INDUSTRIAL PROCESS PLANT, AEROSPACE BRACKET & STRUCTURES",
-    software: "CATIA V5 // PLANT PIPING, AEROSPACE & STRUCTURAL DESIGN",
+    title: "INDUSTRIAL PROCESS PLANT, HINGED SADDLE BRACKET & STRUCTURES",
+    software: "CATIA V5 // PLANT PIPING, STRUCTURAL & MECHANICAL DESIGN",
     views: [
       {
         btnLabel: "Dual-Tower Tank Skid",
@@ -156,11 +156,11 @@ const CAD_ASSEMBLIES = {
           "Horizontal primary storage vessel supporting a grated mezzanine deck, twin vertical process columns, blue interconnecting manifolds, shutoff valve, and access stairway."
       },
       {
-        btnLabel: "Aerospace Hinge Bracket",
-        viewLabel: "Lightweight Ribbed Structural Hinge & Clevis Fitting",
+        btnLabel: "Hinged Saddle Bracket",
+        viewLabel: "Lightweight Ribbed Hinged Saddle Bracket & Clevis Fitting",
         src: "Screenshot 2026-11-25 121553.png",
         notes:
-          "High-stiffness bellcrank/hinge bracket featuring weight-saving triangular truss pockets, precision pivot bore, filleted clevis lugs, and curved aerodynamic flange."
+          "High-stiffness hinged saddle bracket featuring weight-saving triangular truss pockets, precision pivot bore, filleted clevis lugs, and curved saddle flange."
       },
       {
         btnLabel: "Elevated Walkway",
