@@ -398,11 +398,50 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.target === resumeModal) closeResume();
   });
 
+  // Certificate PDF Viewer Modal
+  const certModal = document.getElementById("certModal");
+  const certModalTitle = document.getElementById("certModalTitle");
+  const certIframe = document.getElementById("certIframe");
+  const certOpenNewTabBtn = document.getElementById("certOpenNewTabBtn");
+  const certDownloadBtn = document.getElementById("certDownloadBtn");
+  const closeCertBtn = document.getElementById("closeCertBtn");
+
+  document.querySelectorAll(".open-cert").forEach((card) => {
+    card.addEventListener("click", () => {
+      const pdfPath = card.getAttribute("data-pdf");
+      const title = card.getAttribute("data-title") || "Certificate Viewer";
+      const encodedPath = encodeURI(pdfPath);
+
+      certModalTitle.textContent = title;
+      certIframe.src = encodedPath;
+      certOpenNewTabBtn.href = encodedPath;
+      certDownloadBtn.href = encodedPath;
+
+      certModal.classList.add("open");
+      certModal.setAttribute("aria-hidden", "false");
+    });
+  });
+
+  function closeCertModal() {
+    if (!certModal) return;
+    certModal.classList.remove("open");
+    certModal.setAttribute("aria-hidden", "true");
+    if (certIframe) certIframe.src = "";
+  }
+
+  if (closeCertBtn) closeCertBtn.addEventListener("click", closeCertModal);
+  if (certModal) {
+    certModal.addEventListener("click", (e) => {
+      if (e.target === certModal) closeCertModal();
+    });
+  }
+
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       closeLightbox();
       closeCodeModal();
       closeResume();
+      closeCertModal();
     }
   });
 });

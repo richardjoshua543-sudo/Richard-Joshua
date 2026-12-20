@@ -1308,7 +1308,19 @@ code {
   padding: 1rem;
   display: flex;
   flex-direction: column;
-  gap: 0.3rem;
+  align-items: flex-start;
+  text-align: left;
+  gap: 0.35rem;
+  width: 100%;
+  color: var(--text-primary);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.cert-card:hover {
+  border-color: var(--border-highlight);
+  background: var(--bg-glass-hover);
+  transform: translateY(-2px);
 }
 
 .cert-issuer {
@@ -1320,6 +1332,18 @@ code {
 .cert-name {
   font-size: 0.9rem;
   line-height: 1.35;
+}
+
+.cert-tap-hint {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-size: 0.68rem;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.cert-card:hover .cert-tap-hint {
+  color: var(--accent-primary);
 }
 
 /* ==========================================================================

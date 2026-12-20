@@ -670,22 +670,36 @@
 
             <h3 class="column-heading mono-text cert-heading">CERTIFICATIONS &amp; CREDENTIALS</h3>
             <div class="cert-grid">
-              <div class="cert-card glass-panel">
+              <button type="button" class="cert-card glass-panel open-cert" data-pdf="Certificate/Aerospace Work Experience - Richard Joshua.pdf" data-title="AIRBUS &amp; SPRINGPOD // Aerospace Work Experience in Partnership with Airbus">
                 <span class="cert-issuer mono-text">AIRBUS &amp; SPRINGPOD</span>
                 <h5 class="cert-name">Aerospace Work Experience in Partnership with Airbus</h5>
-              </div>
-              <div class="cert-card glass-panel">
+                <span class="cert-tap-hint mono-text">Tap to view certificate ↗</span>
+              </button>
+              <button type="button" class="cert-card glass-panel open-cert" data-pdf="Certificate/Aircraft Maintenance Technician Career - Richard Joshua.pdf" data-title="AISB &amp; SPRINGPOD // Aircraft Maintenance Technician Career Taster">
+                <span class="cert-issuer mono-text">AISB &amp; SPRINGPOD</span>
+                <h5 class="cert-name">Aircraft Maintenance Technician Career Taster</h5>
+                <span class="cert-tap-hint mono-text">Tap to view certificate ↗</span>
+              </button>
+              <button type="button" class="cert-card glass-panel open-cert" data-pdf="Certificate/solidworks-essentials-certificate.pdf" data-title="SOURCECAD // SolidWorks Essentials">
                 <span class="cert-issuer mono-text">SOURCECAD</span>
                 <h5 class="cert-name">SolidWorks Essentials</h5>
-              </div>
-              <div class="cert-card glass-panel">
+                <span class="cert-tap-hint mono-text">Tap to view certificate ↗</span>
+              </button>
+              <button type="button" class="cert-card glass-panel open-cert" data-pdf="Certificate/AI Fluency for students-crtificate.pdf" data-title="ANTHROPIC // AI Fluency for Students">
                 <span class="cert-issuer mono-text">ANTHROPIC</span>
                 <h5 class="cert-name">AI Fluency for Students</h5>
-              </div>
-              <div class="cert-card glass-panel">
+                <span class="cert-tap-hint mono-text">Tap to view certificate ↗</span>
+              </button>
+              <button type="button" class="cert-card glass-panel open-cert" data-pdf="Certificate/Project Management-certificate.pdf" data-title="UDEMY // Project Management: Choosing &amp; Implementing the Right Tools">
                 <span class="cert-issuer mono-text">UDEMY</span>
-                <h5 class="cert-name">Project Management &amp; Introduction to Risk Management</h5>
-              </div>
+                <h5 class="cert-name">Project Management: Choosing &amp; Implementing the Right Tools</h5>
+                <span class="cert-tap-hint mono-text">Tap to view certificate ↗</span>
+              </button>
+              <button type="button" class="cert-card glass-panel open-cert" data-pdf="Certificate/Risk Management=certificate.pdf" data-title="UDEMY // Introduction to Risk Management">
+                <span class="cert-issuer mono-text">UDEMY</span>
+                <h5 class="cert-name">Introduction to Risk Management</h5>
+                <span class="cert-tap-hint mono-text">Tap to view certificate ↗</span>
+              </button>
             </div>
           </div>
         </div>
@@ -996,6 +1010,23 @@ void stopVehicle() {
       </div>
       <div class="modal-body resume-frame-wrap">
         <iframe src="Richard_Joshua_Ojone_Robotics_Internship_Resume.pdf" title="Richard Joshua Ojone Resume PDF" class="resume-iframe"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- CERTIFICATE PDF MODAL VIEWER -->
+  <div id="certModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-content modal-resume glass-panel">
+      <div class="modal-header">
+        <span class="mono-text" id="certModalTitle">CERTIFICATE_VIEWER.PDF</span>
+        <div class="modal-actions">
+          <a id="certOpenNewTabBtn" href="#" target="_blank" rel="noopener" class="btn btn-glass btn-sm">Open Full Tab</a>
+          <a id="certDownloadBtn" href="#" download class="btn btn-primary btn-sm">Download PDF</a>
+          <button id="closeCertBtn" class="modal-close mono-text" aria-label="Close Certificate Viewer">[ ESC / CLOSE ]</button>
+        </div>
+      </div>
+      <div class="modal-body resume-frame-wrap">
+        <iframe id="certIframe" src="" title="Certificate PDF Viewer" class="resume-iframe"></iframe>
       </div>
     </div>
   </div>
